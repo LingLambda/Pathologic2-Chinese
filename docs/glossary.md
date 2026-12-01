@@ -11,6 +11,7 @@
 - 人物说话要有性格：草原人（族人、虫人）粗粝简短；孩子们说话孩子气、爱用外号；学者文雅、讲理性；审判官冷峻；坏格里夫一伙满口黑话。不要把所有人都翻成同一种书面腔。
 - 信达雅：先忠实，再通顺，再求文采。俄语原文是创作语言，英译有出入时以俄文语义为准（但不要逐字直译俄语句法）。
 - 不要在正文中加译注括号（旧译中已有的“（草原语）”式注释可保留，不新增）。
+- 草原语：整句草原语保留拉丁转写（如 `Bayarlaa.`、`Khaya dee.`），只把标点换成全角；夹在中文句子里的草原语称呼按下表意译（yargachin 开膛手、emshen/emch 郎中、khatangher 同胞、noukher 朋友），不要音译成汉字。
 - 数字、单位保持阿拉伯数字（例如“343 人”）。
 
 ## 主角与称号
@@ -89,3 +90,17 @@
 | Reputation | 声望 | Barter | 以物易物 |
 | Kids / urchins | 孩子们 / 流浪儿 | Dream Mistresses | 梦之女祭司 |
 | Inquisitorial Coupon | 审判官粮票 | Gumstone | 牙龈石 |
+| Bone / Blood / Nerve Layer | 骨层 / 血层 / 神经层 | Stamina | 气息 |
+| Oneirotects | 梦构师 | Focus（Внутренний Покой） | 内在安宁 |
+| Warrens（Солонка） | 盐窟 | Albino / Whiteskin | 白化者 |
+| Bos Turokh | 博斯·图罗赫 | shabnak-adyg | 刹那-艾丹 |
+| udurgh | 乌杜尔格 | Boös（称号） | 牛老大 |
+| Cub（劳拉等对阿泰米的称呼） | 熊仔 | Jester（诺克金的半灵） | 小丑 |
+| Grumby（穆克的狗，Буква） | 字母 | Tower（孩子们对多面体的称呼） | 高塔 |
+| Warden（Служитель） | 侍奉者 | Ragi Barrow | 拉吉古冢 |
+| Rat Prophet | 老鼠先知 | Eagle Mother | 鹰母 |
+| Talon / Beak（坏格里夫手下） | 利爪 / 尖喙 | orderlies（мортусы） | 护工 |
+| Apostate | 叛教者 | Goldbull（Авроксы） | 原牛 |
+| Mother Superior | 超凡之母 | Inquisition | 审判庭 |
+
+萨布罗夫的头衔（俄 комендант，英 governor）统一为“城防司令”。地名、建筑名在界面（`{Building.*}`）、任务和对白中必须一致，以上表为准。
