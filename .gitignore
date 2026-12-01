@@ -1,0 +1,4 @@
+installer/bin/
+installer/obj/
+build/
+dist/
