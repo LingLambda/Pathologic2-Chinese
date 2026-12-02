@@ -110,10 +110,15 @@
 | Smartass（克拉拉对学者的外号） | 聪明蛋 | Overseer Tycheek | 领班泰吉 |
 | Mistress Sand Plague | 沙疫夫人 | Phlegm / Wind / Bile Nyespa | 痰之 / 风之 / 胆之涅斯帕 |
 | Dove（Горлица，孩子外号） | 斑鸠 | tagloor | 命运共同体 |
-| Warren(s)（Короб，白蚁巢一带，≠ Солонка） | 椟匮 | Sahba Usp'tae | 萨巴·艾斯佩蒂 |
+| Warren(s)（Короб，白蚁巢一带，≠ Солонка） | 椟匮 | Sahba Usp'tae（Успине，族名；≠ 城里人叫的 Aspity / Оспина） | 萨巴·乌斯普泰 |
 | Judge（乔尔基·凯恩的称号） | 法官 | Gullet / Guzzle | 狼吞河 / 虎咽河 |
 | Tot（Малыш）/ Teensy / Goose（孩子外号） | 小不点 / 小豆丁 / 大鹅 | Finch / Strain（孩子外号） | 灰雀 / 痛儿 |
 | Dandy / Catnip（孩子外号） | 公子哥 / 猫薄荷 | Scout（Посыльный） | 信使 |
 | Measly（Ячмень，孩子外号） | 麦粒儿 | Kindred（Кровный，傲云与阿泰米互称） | 亲族 |
+| healer（лекарь，对阿泰米的称呼） | 郎中 | sawbones（костоправ） | 接骨匠 |
+| leash（物品） | 皮带 | Turner（крутилка） | 运转器 |
+| udhar（音译例外，沿用） | 乌哈 | Pigeon（不是 Dove） | 鸽子 |
+
+句中草原语称呼的补充意译：khayaala 亲人、kholboön 弟兄、basaghan 姑娘、tenegh 傻瓜、akhar 小子、esegher 前辈。整句草原语、感叹词（Be khara、Bayarlaa、Unente 等），以及对白正在讨论这个词本身的含义时，保留拉丁转写。
 
 萨布罗夫的头衔（俄 комендант，英 governor）统一为“城防司令”。地名、建筑名在界面（`{Building.*}`）、任务和对白中必须一致，以上表为准。
