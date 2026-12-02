@@ -118,6 +118,9 @@
 | healer（лекарь，对阿泰米的称呼） | 郎中 | sawbones（костоправ） | 接骨匠 |
 | leash（物品） | 皮带 | Turner（крутилка） | 运转器 |
 | udhar（音译例外，沿用） | 乌哈 | Pigeon（不是 Dove） | 鸽子 |
+| Bone Stake Lot（Пустырь Костного Столба） | 骨桩场 | Detractor（Обличитель / Обличительница） | 揭发者 |
+| pathoanatomist（патологоанатом） | 病理解剖学家 | caretaker（格蕾丝，Смотрительница кладбища） | 守墓人 |
+| a public Fund（общий Фонд） | 公共基金（专指 the Fund 时用“基金”） | | |
 
 句中草原语称呼的补充意译：khayaala 亲人、kholboön 弟兄、basaghan 姑娘、tenegh 傻瓜、akhar 小子、esegher 前辈。整句草原语、感叹词（Be khara、Bayarlaa、Unente 等），以及对白正在讨论这个词本身的含义时，保留拉丁转写。
 
