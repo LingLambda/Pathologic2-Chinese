@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/banner.png" alt="Pathologic 2 · 完美汉化" width="720"></p>
+
 # 《瘟疫2》简体中文补丁（Pathologic 2 Chinese）
 
 为 Ice-Pick Lodge 的《Pathologic 2》（瘟疫2）制作的玩家汉化。游戏官方只提供英、俄、葡三种语言；本补丁把“简体中文”作为**第四种语言**加入游戏，不覆盖任何原有语言，未翻译的个别文本会自动回退为英文。
@@ -54,3 +56,4 @@ python tools/l10n.py check --game <游戏根目录>
 - 译文为玩家自制的非商业翻译，原文版权归 Ice-Pick Lodge 所有。
 - 字体：Noto Sans SC / Noto Serif SC，SIL Open Font License 1.1（发布包内 `fonts/OFL.txt`）。
 - `installer/classdata.tpk` 来自 [UABEA](https://github.com/nesrak1/UABEA)（MIT）。
+- `docs/images/` 中的宣传图以游戏官方封面为底图（版权归 Ice-Pick Lodge），“完美汉化”字样使用马善政毛笔楷书（Ma Shan Zheng，SIL Open Font License 1.1）。
