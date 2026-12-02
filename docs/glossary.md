@@ -10,7 +10,7 @@
 - `<empty>` 原样保留。
 - 人物说话要有性格：草原人（族人、虫人）粗粝简短；孩子们说话孩子气、爱用外号；学者文雅、讲理性；审判官冷峻；坏格里夫一伙满口黑话。不要把所有人都翻成同一种书面腔。
 - 信达雅：先忠实，再通顺，再求文采。俄语原文是创作语言，英译有出入时以俄文语义为准（但不要逐字直译俄语句法）。
-- 不要在正文中加译注括号（旧译中已有的“（草原语）”式注释可保留，不新增）。
+- 不要在正文中加译注括号；旧译自加的 `<i>…</i>（草原语）` 式注释一律去掉，标记与原文保持一致。
 - 草原语：整句草原语保留拉丁转写（如 `Bayarlaa.`、`Khaya dee.`），只把标点换成全角；夹在中文句子里的草原语称呼按下表意译（yargachin 开膛手、emshen/emch 郎中、khatangher 同胞、noukher 朋友），不要音译成汉字。
 - 数字、单位保持阿拉伯数字（例如“343 人”）。
 
@@ -92,7 +92,7 @@
 | Inquisitorial Coupon | 审判官粮票 | Gumstone | 牙龈石 |
 | Bone / Blood / Nerve Layer | 骨层 / 血层 / 神经层 | Stamina | 气息 |
 | Oneirotects | 梦构师 | Focus（Внутренний Покой） | 内在安宁 |
-| Warrens（Солонка） | 盐窟 | Albino / Whiteskin | 白化者 |
+| Warrens（Солонка，字幕里的地名） | 盐窟 | Albino / Whiteskin | 白化者 |
 | Bos Turokh | 博斯·图罗赫 | shabnak-adyg | 刹那-艾丹 |
 | udurgh | 乌杜尔格 | Boös（称号） | 牛老大 |
 | Cub（劳拉等对阿泰米的称呼） | 熊仔 | Jester（诺克金的半灵） | 小丑 |
@@ -102,5 +102,18 @@
 | Talon / Beak（坏格里夫手下） | 利爪 / 尖喙 | orderlies（мортусы） | 护工 |
 | Apostate | 叛教者 | Goldbull（Авроксы） | 原牛 |
 | Mother Superior | 超凡之母 | Inquisition | 审判庭 |
+| Fat Vlad（Толстый Влад，大维拉德的诨名） | 胖维拉德 | the Fund（фонд） | 基金 |
+| Middle / Upper / Lower Town | 中城区 / 上城区 / 下城区 | the Basket（Корзинка） | 篮子 |
+| Patches（Починка） | 破烂儿 | swevery（савьюр） | 赛薇 |
+| erdem（对学者的称呼） | 学究 | oynon | 大夫 |
+| esegher | 前辈 | chimera（химера） | 嵌合体 |
+| Smartass（克拉拉对学者的外号） | 聪明蛋 | Overseer Tycheek | 领班泰吉 |
+| Mistress Sand Plague | 沙疫夫人 | Phlegm / Wind / Bile Nyespa | 痰之 / 风之 / 胆之涅斯帕 |
+| Dove（Горлица，孩子外号） | 斑鸠 | tagloor | 命运共同体 |
+| Warren(s)（Короб，白蚁巢一带，≠ Солонка） | 椟匮 | Sahba Usp'tae | 萨巴·艾斯佩蒂 |
+| Judge（乔尔基·凯恩的称号） | 法官 | Gullet / Guzzle | 狼吞河 / 虎咽河 |
+| Tot（Малыш）/ Teensy / Goose（孩子外号） | 小不点 / 小豆丁 / 大鹅 | Finch / Strain（孩子外号） | 灰雀 / 痛儿 |
+| Dandy / Catnip（孩子外号） | 公子哥 / 猫薄荷 | Scout（Посыльный） | 信使 |
+| Measly（Ячмень，孩子外号） | 麦粒儿 | Kindred（Кровный，傲云与阿泰米互称） | 亲族 |
 
 萨布罗夫的头衔（俄 комендант，英 governor）统一为“城防司令”。地名、建筑名在界面（`{Building.*}`）、任务和对白中必须一致，以上表为准。

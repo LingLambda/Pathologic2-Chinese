@@ -2,3 +2,4 @@ installer/bin/
 installer/obj/
 build/
 dist/
+__pycache__/
